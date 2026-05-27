@@ -1,0 +1,25 @@
+{
+    "name":"Tiempo de Cambio",
+    "short_name":"TiempoCambio",
+
+    "start_url":"/tiempo-cambio/pages/dashboard.php",
+
+    "display":"standalone",
+    "display_override":["window-controls-overlay"],
+
+    "background_color":"#0f172a",
+
+    "theme_color":"#2563eb",
+
+    "orientation":"portrait",
+
+    "icons":[
+        {
+            "src":"icono.png",
+
+            "sizes":"192x192",
+
+            "type":"image/png"
+        }
+    ]
+}
